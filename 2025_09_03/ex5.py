@@ -18,3 +18,5 @@ z = x - y
 print(f"x {x}")
 print(f"y {y}")
 print(f"z {z}")
+
+print("FIM")
